@@ -1,0 +1,42 @@
+.nav {
+  height: 12%;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position:fixed;
+  top:0;
+  left:0;
+  background-color: white;
+}
+
+.nav .title {
+  height: 100%;
+  width: 29%;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 20px;
+  font-size: 1.4rem;
+  color: #333;
+}
+.nav .list {
+  height: 100%;
+  width: 71%;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 50px;
+  
+}
+
+.nav ol {
+  list-style: none;
+  padding:0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.nav ol li {
+  font-size: 0.9rem;
+}

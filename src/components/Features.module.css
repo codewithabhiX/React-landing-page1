@@ -1,0 +1,26 @@
+.f {
+    height: 30%;
+    width: 90%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.f h2{
+text-transform: uppercase;
+font-size: 2rem;
+}
+
+.f span{
+    width: 5%;
+    height: 6px;
+    background: linear-gradient(to right, #6372ff, #5ca9fb);
+}
+
+.cardContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:40px;
+}
+

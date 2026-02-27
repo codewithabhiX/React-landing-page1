@@ -1,0 +1,27 @@
+.card{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin:1.8rem;
+}
+
+.card div {
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+    text-align: center;
+    background: linear-gradient(to right, #6372ff, #5ca9fb);
+
+}
+
+.card div i {
+    font-size: 30px;
+    margin: 33px;
+    color: white;
+}
+
+.card p {
+    text-align: center;
+    font-size: 0.95rem;
+}

@@ -1,0 +1,33 @@
+.our{
+height: 50%;
+width: 100%;
+margin-top:6rem;
+background: linear-gradient(to right, #6372ff, #5ca9fb);
+display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+
+.our h2 {
+    margin-top: 5rem;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+.our span {
+    display: inline-block;
+    width: 5%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.3);
+    margin-top:-1.2rem;
+}
+
+.ourCard{
+    display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 10px;
+        height: 50%;
+        width: 85%;
+}
